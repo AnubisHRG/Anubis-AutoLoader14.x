@@ -1,0 +1,23 @@
+# Build outputs
+*.elf
+*.bin
+*.o
+!payloads/autoload.elf
+!frontend/elnino/elfldr.elf
+build/
+dist/
+frontend/dist/
+include/embedded_autoload.c
+include/embedded_autoload.h
+include/file_registry.c
+include/file_registry.h
+include/.file_registry.stamp
+include/wkali_version.h
+assets/param.json
+
+# Local tooling output
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+*.log
