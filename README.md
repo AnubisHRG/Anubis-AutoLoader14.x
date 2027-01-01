@@ -2,7 +2,7 @@
 
 An offline PS5 homescreen autoloader for firmware 14.00–14.42. The installer caches the Anubis page locally, installs the homescreen app, and hands off to the bundled payload after the jailbreak chain succeeds.
 
-![Anubis-AutoLoader14.x](assets/sc.jpg)
+![Anubis-AutoLoader14.x](assets/sc2.jpg)
 ## Build
 
 The build requires Python 3, Node.js (for tests), Docker, and the PS5 Payload SDK. The SDK Dockerfile and shared installer helpers are provided by the `ps5-webkit-remote-loader` submodule.
